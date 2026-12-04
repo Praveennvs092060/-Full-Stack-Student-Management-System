@@ -3,9 +3,10 @@
 All project links, screenshots, and submission references for **ScholarSync — Full Stack Student & Attendance Management System** are stored in this folder.
 
 ## Repository & Live Website Links
-- **GitHub Repository URL:** https://github.com/Praveennvs092060/-Full-Stack-Student-Management-System
-- **Live Website URL (GitHub Pages):** https://praveennvs092060.github.io/-Full-Stack-Student-Management-System/
-  - *Activation (2 clicks in GitHub):* Open **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / Folder: `/docs` → Save* (or select **GitHub Actions**).
+- **Week 4 GitHub Repository URL:** https://github.com/Praveennvs092060/-Full-Stack-Student-Management-System
+- **Combined Weeks 1–4 GitHub Repository URL:** https://github.com/Praveennvs092060/Student-Attendenace-Management-System
+- **Live Website URL (Active GitHub Pages):** https://praveennvs092060.github.io/Student-Attendenace-Management-System/
+- **GitHub Pages URL for `-Full-Stack-Student-Management-System`:** https://praveennvs092060.github.io/-Full-Stack-Student-Management-System/ *(enable Pages → `main` / `/docs` in Settings)*
 - **Full-Stack Deployment Blueprint (Node + MySQL):** `render.yaml` included for [Render](https://dashboard.render.com/blueprints)
 - **LinkedIn Post URL:** `<add-your-week4-linkedin-post-url-here>`
 
